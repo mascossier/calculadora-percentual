@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Divisão de Valores</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+
+</head>
+<body>
+
+  <div class="container">
+    <h2>Calculadora de Percentuais</h2>
+
+    <input type="number" id="valor" placeholder="Digite o valor" step="0.01">
+
+   <button class="calcular" onclick="calcular()">Calcular</button>
+<button class="limpar" onclick="limpar()">Limpar</button>
+
+    <div class="resultado">
+      <p>Custo (50%): <span id="a">-</span></p>
+      <p>Imposto (30%): <span id="b">-</span></p>
+      <p>Lucro (20%): <span id="c">-</span></p>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+</body>
+</html>
